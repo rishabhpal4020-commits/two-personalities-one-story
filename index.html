@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff7f2" />
+  <meta name="description" content="A little anniversary corner celebrating two different personalities and one shared story." />
+  <title>Two Personalities, One Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar"><a class="brand" href="#home">♡ two of a kind</a><nav><a href="#story">Our story</a><a href="#memories">Memories</a><a href="#notes">Little notes</a></nav></div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE CORNER OF THE INTERNET · MADE FOR TWO</p>
+        <h1>Different worlds.<br><em>One favourite</em> story.</h1>
+        <p class="intro">One of you saves every sweet little moment. The other turns ordinary days into funny stories. Somehow, it works beautifully.</p>
+        <a class="button" href="#story">Explore our story <span>↗</span></a>
+        <div class="hero-foot"><span>✦ sentimental heart</span><span>✦ playful spirit</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="sun"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="photo-placeholder"><span>YOUR<br>FAVOURITE<br>PHOTO</span><small>replace with your picture</small></div>
+        <span class="sticker sticker-one">the softie ♡</span><span class="sticker sticker-two">the chaos ✷</span>
+        <span class="spark spark-one">✳</span><span class="spark spark-two">✦</span>
+      </div>
+    </section>
+
+    <section class="personalities section">
+      <div class="section-heading"><p class="eyebrow">THE PERFECT CONTRAST</p><h2>Two personalities,<br><em>one lovely team.</em></h2></div>
+      <div class="personality-grid">
+        <article class="person-card soft">
+          <div class="emoji">☁️</div><p class="card-kicker">PERSON 01 · THE HEART</p><h3>The sentimental one</h3>
+          <p>Remembers the dates, notices the little things, and believes the smallest moments deserve a place in the scrapbook.</p>
+          <div class="traits"><span>Thoughtful</span><span>Romantic</span><span>Detail lover</span></div>
+        </article>
+        <article class="person-card fun">
+          <div class="emoji">⚡</div><p class="card-kicker">PERSON 02 · THE SPARK</p><h3>The playful one</h3>
+          <p>Brings the jokes, makes spontaneous plans, and can turn a simple errand into a story worth retelling.</p>
+          <div class="traits"><span>Funny</span><span>Adventurous</span><span>Big energy</span></div>
+        </article>
+      </div>
+      <p class="together-line">A little calm, a little chaos — and a lot of shared memories. <span>♡</span></p>
+    </section>
+
+    <section class="story section" id="story">
+      <div class="section-heading"><p class="eyebrow">CHAPTERS OF US</p><h2>It started with <em>hello.</em></h2><p class="muted">Edit these sample milestones to tell your real story.</p></div>
+      <div class="timeline">
+        <article><span class="timeline-dot">01</span><div><p class="date">THE BEGINNING</p><h3>The first hello</h3><p>That one conversation that became the start of something memorable.</p></div></article>
+        <article><span class="timeline-dot">02</span><div><p class="date">THE LITTLE THINGS</p><h3>Inside jokes unlocked</h3><p>Some jokes make no sense to anyone else. That's what makes them yours.</p></div></article>
+        <article><span class="timeline-dot">03</span><div><p class="date">MORE ADVENTURES</p><h3>Another favourite memory</h3><p>Replace this with a trip, a celebration, or an ordinary day you both loved.</p></div></article>
+      </div>
+    </section>
+
+    <section class="memories section" id="memories">
+      <div class="section-heading"><p class="eyebrow">THE MEMORY WALL</p><h2>Little moments, <em>kept forever.</em></h2><p class="muted">Swap these placeholders for your own photos in the assets folder.</p></div>
+      <div class="memory-grid">
+        <div class="memory m1"><span>PHOTO 01</span><small>our favourite day</small></div>
+        <div class="memory m2"><span>PHOTO 02</span><small>laughing again</small></div>
+        <div class="memory m3"><span>PHOTO 03</span><small>just us</small></div>
+      </div>
+    </section>
+
+    <section class="notes section" id="notes">
+      <div class="note-card"><p class="eyebrow">A NOTE FOR BOTH OF YOU</p><h2>Here's to being <em>perfectly different.</em></h2><p>May there always be someone to remember the details, someone to make you laugh, and plenty of reasons to keep making memories together.</p><button class="button" id="surpriseBtn" type="button">Open a little surprise ✨</button><p class="surprise" id="surprise" aria-live="polite"></p></div>
+    </section>
+
+    <section class="anniversary section">
+      <p class="eyebrow">SAVE THE DATE</p><h2>Our next celebration</h2><p class="muted">Add your anniversary date in <code>script.js</code>.</p><div class="countdown" id="countdown"><div><strong>--</strong><span>days</span></div><div><strong>--</strong><span>hours</span></div><div><strong>--</strong><span>minutes</span></div><div><strong>--</strong><span>seconds</span></div></div>
+    </section>
+  </main>
+  <footer><span>Made with care, for two unique people.</span><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
